@@ -12,6 +12,7 @@
             <ul>
                 <li><a href="#about">About</a></li>
                 <li><a href="#goals">Goals</a></li>
+                <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
     </header>
@@ -49,23 +50,25 @@
         </section>
 
         <section id="contact">
-            <form action="">
+            <h2>Contact</h2>
+            <form action="" method="post">
                 <div>
                     <label for="name">Enter your name:</label>
-                    <input type="text" id="name">
+                    <input type="text" name="name" id="name" required>
                 </div>
 
                 <div>
                     <label for="email">Enter your email:</label>
-                    <input type="email" id="email">
+                    <input type="email" name="email" id="email" required>
                 </div>
 
                 <div>
-                    <textarea name="placeholder" id="placeholder">I like baking cookies</textarea>
+                    <label for="message">Input your message:</label>
+                    <textarea name="message" id="message" placeholder="Write down your text"></textarea>
                 </div>
 
                 <div>
-                    <button class="submit">Submit</button>
+                    <button class="submit" type="submit">Submit</button>
                 </div>
             </form>
         </section>
